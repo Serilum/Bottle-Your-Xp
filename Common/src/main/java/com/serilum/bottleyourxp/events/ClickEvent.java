@@ -1,9 +1,9 @@
 package com.serilum.bottleyourxp.events;
 
 import com.serilum.bottleyourxp.config.ConfigHandler;
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.ExperienceFunctions;
-import com.natamus.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.ExperienceFunctions;
+import com.serilum.collective.functions.ItemFunctions;
 
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;

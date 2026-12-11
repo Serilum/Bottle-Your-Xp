@@ -2,8 +2,8 @@ package com.serilum.bottleyourxp;
 
 import com.serilum.bottleyourxp.events.ClickEvent;
 import com.serilum.bottleyourxp.util.Reference;
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 
