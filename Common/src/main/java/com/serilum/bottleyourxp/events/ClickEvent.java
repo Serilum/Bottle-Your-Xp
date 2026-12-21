@@ -13,9 +13,9 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 
 public class ClickEvent {
-	public static InteractionResultHolder<ItemStack> onClickBottle(Player player, Level world, InteractionHand hand) {
+	public static InteractionResultHolder<ItemStack> onClickBottle(Player player, Level level, InteractionHand hand) {
 		ItemStack itemstack = player.getItemInHand(hand);
-		if (world.isClientSide) {
+		if (level.isClientSide) {
 			return InteractionResultHolder.pass(itemstack);
 		}
 		
@@ -31,6 +31,7 @@ public class ClickEvent {
 					
 					ExperienceFunctions.addPlayerXP(player, -ConfigHandler.rawXpConsumedOnCreation);
 					ItemFunctions.shrinkGiveOrDropItemStack(player, hand, itemstack, new ItemStack(Items.EXPERIENCE_BOTTLE, 1));
+					return InteractionResultHolder.success(itemstack);
 				}
 			}
 		}
