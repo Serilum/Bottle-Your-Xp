@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "bottleyourxp",
-  "version": "3.6",
+  "version": "3.7",
 
   "name": "Bottle Your Xp",
   "description": "A minimalistic configurable mod that allows the creation of experience bottles from your own gathered xp.",
@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=9.2"
+    "collective": ">=9.5"
   },
 
   "custom": {
